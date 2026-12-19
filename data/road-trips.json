@@ -1,0 +1,82 @@
+[
+ {
+  "id": "road-01",
+  "name": "Leh–Manali Highway (NH 3)",
+  "route": "Manali → Leh",
+  "states": "Himachal Pradesh, Ladakh",
+  "highlights": "High passes of Rohtang, Baralacha La and Tanglang La over stark cold desert.",
+  "stops": "Manali, Keylong, Baralacha La, Sarchu, Pang, Leh",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-02",
+  "name": "Mumbai–Goa Coastal Road (NH 66)",
+  "route": "Mumbai → Goa",
+  "states": "Maharashtra, Goa",
+  "highlights": "Konkan coast of forts, creeks, cashew groves and fishing villages.",
+  "stops": "Mumbai, Alibag detour, Ratnagiri, Malvan, Panaji",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-03",
+  "name": "Golden Quadrilateral",
+  "route": "Delhi–Mumbai–Chennai–Kolkata loop",
+  "states": "Pan-India",
+  "highlights": "The great highway square linking India's four metros and historic corridors.",
+  "stops": "Pan-India — plan in state-wise legs.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-04",
+  "name": "Chennai–Puducherry ECR (SH 49)",
+  "route": "Chennai → Puducherry",
+  "states": "Tamil Nadu, Puducherry",
+  "highlights": "East Coast Road past Mahabalipuram shore temples and fishing hamlets.",
+  "stops": "Chennai, Mahabalipuram, Kalpakkam, Puducherry",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-05",
+  "name": "Delhi–Jaipur Expressway route (NH 48)",
+  "route": "Delhi → Jaipur",
+  "states": "Delhi, Haryana, Rajasthan",
+  "highlights": "Expressway gateway from the capital plains to Jaipur's heritage ring.",
+  "stops": "Delhi, Gurugram, Neemrana, Jaipur",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-06",
+  "name": "Guwahati–Tawang",
+  "route": "Guwahati → Tawang",
+  "states": "Assam, Arunachal Pradesh",
+  "highlights": "Brahmaputra plains climbing to Sela Pass and the monastery town.",
+  "stops": "Guwahati, Tezpur, Bomdila, Dirang, Sela, Tawang",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-07",
+  "name": "Kochi–Alleppey Coastal",
+  "route": "Kochi → Alappuzha",
+  "states": "Kerala",
+  "highlights": "Backwater canals, coir villages and Chinese-net shores of Malabar.",
+  "stops": "Kochi, Cherai, Munambam, Alappuzha",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "road-08",
+  "name": "Bengaluru–Coorg",
+  "route": "Bengaluru → Madikeri",
+  "states": "Karnataka",
+  "highlights": "Coffee-country climb through Mysuru plains into Kodagu mist.",
+  "stops": "Bengaluru, Mysuru, Kushalnagar, Madikeri",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ }
+]

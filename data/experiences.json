@@ -1,0 +1,122 @@
+[
+ {
+  "id": "exp-01",
+  "name": "Varanasi Sunrise Boat & Ghats Walk",
+  "state": "Uttar Pradesh",
+  "type": "Heritage Walk",
+  "description": "Dawn along the ghats as prayers, baths and boats animate the Ganga.",
+  "note": "Highly recommended with a local boatman/guide.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-02",
+  "name": "Hampi Heritage Walk",
+  "state": "Karnataka",
+  "type": "Heritage Walk",
+  "description": "Boulder ruins, bazaar street and river temples with a licensed guide.",
+  "note": "Half-day guided walk.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-03",
+  "name": "Jaipur Craft Studio Visits",
+  "state": "Rajasthan",
+  "type": "Workshop",
+  "description": "Blue pottery, block printing and gem-cutting studios of the Pink City.",
+  "note": "Book studio visits directly.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-04",
+  "name": "Kutch Artisan Village Tour",
+  "state": "Gujarat",
+  "type": "Village Experience",
+  "description": "Rogan painting, Ajrakh block printing and tangaliya weaving villages.",
+  "note": "Stay with responsible homestays in Bhuj region.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-05",
+  "name": "Majuli Homestay & Satra Visit",
+  "state": "Assam",
+  "type": "Village Experience",
+  "description": "Ferry to the river island for satraGood evening... satra culture and paddy-cycle living.",
+  "note": "Homestay via local hosts; best Oct-Mar.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-06",
+  "name": "Ladakh Monastery Homestay Circuit",
+  "state": "Ladakh",
+  "type": "Village Experience",
+  "description": "Family homestays near Leh monasteries with local meals.",
+  "note": "Acclimatise first; choose community-run stays.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-07",
+  "name": "Kochi Heritage & Food Walk",
+  "state": "Kerala",
+  "type": "Food Experience",
+  "description": "Fort Kochi lanes, spice warehouses, seafood thalis and art cafes.",
+  "note": "Evening guided walks operate seasonally.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-08",
+  "name": "Raghurajpur Pattachitra Village",
+  "state": "Odisha",
+  "type": "Workshop",
+  "description": "Watch palm-leaf and cloth painters in the heritage crafts village near Puri.",
+  "note": "Day trip from Puri.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-09",
+  "name": "Cherrapunji Living Root Bridge Trek",
+  "state": "Meghalaya",
+  "type": "Nature Experience",
+  "description": "Guided trek to double-decker root bridges with Khasi village hosts.",
+  "note": "Dry-season trekking safer; hire local guides.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-10",
+  "name": "Sundarbans Village Eco-Tour",
+  "state": "West Bengal",
+  "type": "Nature Experience",
+  "description": "Boat-based mangrove ecology with riverside village life.",
+  "note": "Travel with licensed operators only.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-11",
+  "name": "Ayurveda Wellness Stay, Kerala",
+  "state": "Kerala",
+  "type": "Wellness",
+  "description": "Classical Ayurvedic therapies in licensed Kerala centres.",
+  "note": "Verify licences and treatment plans directly.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ },
+ {
+  "id": "exp-12",
+  "name": "Tamil Temple Architecture Tour",
+  "state": "Tamil Nadu",
+  "type": "Heritage Walk",
+  "description": "Madurai-Thanjavur-Kumbakonam Chola temple trail with an archaeology guide.",
+  "note": "Oct-Mar comfortable season.",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en",
+  "verified": true
+ }
+]

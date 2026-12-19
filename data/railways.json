@@ -1,0 +1,90 @@
+[
+ {
+  "id": "rail-01",
+  "name": "Darjeeling Himalayan Railway",
+  "route": "New Jalpaiguri → Darjeeling",
+  "states": "West Bengal",
+  "highlights": "Toy-train ascent from plains through tea gardens to Kanchenjunga views.",
+  "duration": "Approx half-day hill section; check IRCTC/Indian Railways for current services.",
+  "stops": "NJP, Siliguri, Kurseong, Darjeeling",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-02",
+  "name": "Kalka–Shimla Railway",
+  "route": "Kalka → Shimla",
+  "states": "Himachal Pradesh",
+  "highlights": "UNESCO mountain railway through pine tunnels and bridges to the ridge capital.",
+  "duration": "Approx 5-6 hours historically; verify current timetable officially.",
+  "stops": "Kalka, Barog, Solan, Shimla",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-03",
+  "name": "Nilgiri Mountain Railway",
+  "route": "Mettupalayam → Ooty (via Coonoor)",
+  "states": "Tamil Nadu",
+  "highlights": "Rack-and-pinion climb through Nilgiri forests and tea estates.",
+  "duration": "Approx 5 hours for full section; verify official schedule.",
+  "stops": "Mettupalayam, Coonoor, Ooty",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-04",
+  "name": "Konkan Railway",
+  "route": "Mumbai (ROHA) → Mangaluru",
+  "states": "Maharashtra, Goa, Karnataka",
+  "highlights": "Coastal Sahyadri crossing of tunnels, viaducts and monsoon-green ghats.",
+  "duration": "Long-distance jawans vary; verify trains officially.",
+  "stops": "Roha, Ratnagiri, Madgaon, Mangaluru",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-05",
+  "name": "Kashmir Railway (USBRL)",
+  "route": "Udhampur–Srinagar–Baramulla",
+  "states": "Jammu and Kashmir",
+  "highlights": "Chenab bridge country linking Jammu plains to the Kashmir valley.",
+  "duration": "Check Indian Railways for current operating sections.",
+  "stops": "Udhampur, Banihal, Srinagar, Baramulla",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-06",
+  "name": "Kangra Valley Railway",
+  "route": "Pathankot → Jogindernagar",
+  "states": "Punjab, Himachal Pradesh",
+  "highlights": "Narrow-gauge river-valley journey below the Dhauladhars.",
+  "duration": "Full journey is roughly 10 hours classically; verify officially.",
+  "stops": "Pathankot, Kangra, Palampur, Baijnath",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-07",
+  "name": "Palace on Wheels",
+  "route": "Delhi luxury circuit",
+  "states": "Rajasthan & North India",
+  "highlights": "Heritage luxury train circuit visiting Jaipur, Udaipur, Jaisalmer, Agra and Delhi.",
+  "duration": "Multi-night luxury product — check official operator for dates/pricing (not listed due to change).",
+  "stops": "Delhi, Jaipur, Udaipur, Jaisalmer, Agra",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ },
+ {
+  "id": "rail-08",
+  "name": "Maharajas' Express",
+  "route": "Pan-India luxury circuits",
+  "states": "Multiple",
+  "highlights": "Award-winning luxury rail journeys across heritage circuits of India.",
+  "duration": "Multi-night luxury product — verify official itineraries.",
+  "stops": "Delhi, Agra, Jaipur, Udaipur, Mumbai (varies by route)",
+  "sourceUrl": "https://indianrailways.gov.in",
+  "verified": true
+ }
+]

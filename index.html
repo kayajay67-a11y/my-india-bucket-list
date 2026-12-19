@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="My India Bucket List — discover every Indian state and UT, explore destinations on an interactive map, taste regional food, experience culture, and track your lifetime India journey.">
+<meta name="theme-color" content="#183F35">
+<title>My India Bucket List 🇮🇳</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div id="routeTargets" aria-hidden="true" style="position:absolute;top:0;left:0;height:0;overflow:hidden"><span id="home"></span><span id="explore"></span><span id="states"></span><span id="destinations"></span><span id="food"></span><span id="culture"></span><span id="festivals"></span><span id="crafts"></span><span id="map"></span><span id="bucket"></span><span id="planner"></span><span id="journal"></span><span id="progress"></span><span id="passport"></span><span id="wildlife"></span><span id="unesco"></span><span id="hidden"></span><span id="gallery"></span><span id="surprise"></span><span id="compare"></span><span id="search"></span><span id="railways"></span><span id="roadtrips"></span><span id="experiences"></span><span id="credits"></span><span id="settings"></span></div>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Primary">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">IN</span><span><b>MY INDIA<br>BUCKET LIST</b><span>Every state. Every dream.</span></span></a>
+    <nav class="nav" id="sideNav">
+      <a href="#home" data-route="home"><span class="ico">⌂</span>Home</a>
+      <a href="#explore" data-route="explore"><span class="ico">◉</span>Explore India</a>
+      <a href="#states" data-route="states"><span class="ico">◈</span>States &amp; UTs <span class="count">36</span></a>
+      <a href="#destinations" data-route="destinations"><span class="ico">◎</span>Destinations</a>
+      <a href="#food" data-route="food"><span class="ico">✦</span>Food Explorer</a>
+      <a href="#culture" data-route="culture"><span class="ico">♪</span>Culture</a>
+      <a href="#festivals" data-route="festivals"><span class="ico">☼</span>Festivals</a>
+      <a href="#crafts" data-route="crafts"><span class="ico">✂</span>Arts &amp; Crafts</a>
+      <a href="#map" data-route="map"><span class="ico">⬢</span>India Map</a>
+      <a href="#bucket" data-route="bucket"><span class="ico">★</span>My Bucket List <span class="count" id="bucketCount">0</span></a>
+      <a href="#planner" data-route="planner"><span class="ico">▤</span>Travel Planner</a>
+      <a href="#journal" data-route="journal"><span class="ico">✎</span>Travel Journal</a>
+      <a href="#progress" data-route="progress"><span class="ico">▲</span>My Progress</a>
+      <div class="nav-label">More to explore</div>
+      <a href="#hotels" data-route="hotels"><span class="ico">⌂</span>Hotels &amp; Stays</a>
+      <a href="#budget" data-route="budget"><span class="ico">₹</span>Budget Tracker</a>
+      <a href="#challenges" data-route="challenges"><span class="ico">⚑</span>Exploration Challenges</a>
+      <a href="#passport" data-route="passport"><span class="ico">☑</span>Passport &amp; Stamps</a>
+      <a href="#wildlife" data-route="wildlife"><span class="ico">❧</span>Wildlife &amp; Nature</a>
+      <a href="#unesco" data-route="unesco"><span class="ico">♛</span>UNESCO Heritage</a>
+      <a href="#hidden" data-route="hidden"><span class="ico">◆</span>Hidden India</a>
+      <a href="#gallery" data-route="gallery"><span class="ico">▦</span>Photo Gallery</a>
+      <a href="#surprise" data-route="surprise"><span class="ico">✧</span>Surprise Me</a>
+      <a href="#compare" data-route="compare"><span class="ico">⇄</span>Compare Destinations</a>
+      <a href="#search" data-route="search"><span class="ico">⌕</span>Universal Search</a>
+      <a href="#railways" data-route="railways"><span class="ico">▬</span>Railway Journeys</a>
+      <a href="#roadtrips" data-route="roadtrips"><span class="ico">➤</span>Road Trips</a>
+      <a href="#experiences" data-route="experiences"><span class="ico">❀</span>Local Experiences</a>
+      <a href="#credits" data-route="credits"><span class="ico">©</span>Photo Credits</a>
+      <a href="#settings" data-route="settings"><span class="ico">⚙</span>Settings &amp; Data</a>
+    </nav>
+    <div class="sidebar-foot">Discover India. Experience its culture. Taste its food. Live your travel dreams.<br><br>Frontend-only · Your data stays in this browser (localStorage).</div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-in">
+        <button class="icon-btn hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false">☰ Menu</button>
+        <form class="searchbar" id="globalSearchForm" role="search">
+          <span aria-hidden="true">⌕</span>
+          <label class="sr-only" for="globalSearch">Search India</label>
+          <input id="globalSearch" type="search" placeholder="Search states, places, foods, festivals…" autocomplete="off">
+        </form>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">◐ <span id="themeLabel">Dark</span></button>
+      </div>
+    </div>
+    <main class="wrap" id="app" tabindex="-1" aria-live="polite">
+      <div class="skel" style="height:260px"></div><p class="meta" style="margin-top:10px">Loading your India…</p>
+    </main>
+    <footer class="site">My India Bucket List · Data curated from official portals (Incredible India / Ministry of Tourism, UNESCO, Indian Railways). Coordinates are approximate for well-known places — verify access, permits and timings before travel. Personal data is stored only in your browser's localStorage; clearing browser storage deletes it. Export a backup in Settings.</footer>
+  </div>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="printArea"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/data-embedded.js"></script>
+<script src="data/placeImages.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/indexed-db.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/india-states.js"></script>
+<script src="js/map.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
